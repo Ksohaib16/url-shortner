@@ -3,6 +3,7 @@ use std::sync::{Arc, Mutex};
 
 use crate::links::models::Link;
 
+#[derive(Clone)]
 pub struct AppState {
     pub links: Arc<Mutex<HashMap<String, Link>>>,
 }
