@@ -3,6 +3,7 @@ use axum::Router;
 use tokio::net::TcpListener;
 
 mod config;
+mod error;
 mod health;
 mod links;
 mod state;
